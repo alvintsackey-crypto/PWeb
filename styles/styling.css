@@ -1,0 +1,13 @@
+.myp p {
+  color: red;
+}
+
+h1,
+h2,
+p {
+  color: rgb(34, 11, 1);
+}
+
+.div3 > div {
+  color: yellowgreen;
+}

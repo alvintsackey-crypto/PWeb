@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - Astronomy Website</title>
+    <!-- 1. Shared global styles (navbar, background, buttons, footer) -->
+    <link rel="stylesheet" href="styles/style.css" />
+    <!-- 2. Separate dedicated stylesheet for the slideshow -->
+    <link rel="stylesheet" href="styles/service.css" />
+    <link rel="icon" href="img/nature.jpg" />
+  </head>
+  <body>
+    <!-- Navigation Bar Container -->
+    <nav class="navbar">
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+      <div class="nav-links">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="about.html" class="nav-btn">About</a>
+        <a href="service.html" class="nav-btn active">Service</a>
+        <a href="info.html" class="nav-btn">Info</a>
+        <a href="contact.html" class="nav-btn">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Main Content Body with Slideshow -->
+    <main class="hero-section">
+      <div class="content-box">
+        <h1>Our Featured Services & Views</h1>
+        <p>
+          Browse through our observatory services and highlighted telescope
+          captures below:
+        </p>
+
+        <!-- Slideshow Container -->
+        <div class="slideshow-container">
+          <!-- Slide 1 -->
+          <div class="slide fade">
+            <img
+              src="img/earthpic.jpg"
+              alt="earth picture"
+              style="width: 100%; border-radius: 5px"
+            />
+            <div class="slide-caption">Picture of the Earth</div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slide fade">
+            <img
+              src="img/galaxypic.jpg"
+              alt="Spiral Galaxy"
+              style="width: 100%; border-radius: 5px"
+            />
+            <div class="slide-caption">Astrophotography Workshops</div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide fade">
+            <img
+              src="img/icelandpic.jpg"
+              alt="Iceland picture"
+              style="width: 100%; border-radius: 5px"
+            />
+            <div class="slide-caption">Picture Of Iceland</div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="slide fade">
+            <img
+              src="img/islandpic.jpg"
+              alt="Island picture"
+              style="width: 100%; border-radius: 5px"
+            />
+            <div class="slide-caption">Picture of an Island</div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="slide fade">
+            <img
+              src="img/naturepic.jpg"
+              alt="Nature picture"
+              style="width: 100%; border-radius: 5px"
+            />
+            <div class="slide-caption">Picture of Nature</div>
+          </div>
+
+          <!-- Next and Previous Arrows -->
+          <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Astronomy Website. Exploring the cosmos together.</p>
+    </footer>
+
+    <!-- JavaScript to handle the slideshow clicks -->
+    <script>
+      let slideIndex = 1;
+      showSlides(slideIndex);
+
+      function plusSlides(n) {
+        showSlides((slideIndex += n));
+      }
+
+      function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("slide");
+        if (n > slides.length) {
+          slideIndex = 1;
+        }
+        if (n < 1) {
+          slideIndex = slides.length;
+        }
+        for (i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+        slides[slideIndex - 1].style.display = "block";
+      }
+    </script>
+  </body>
+</html>

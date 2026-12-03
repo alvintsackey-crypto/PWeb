@@ -1,0 +1,248 @@
+/* ==========================================
+   1. GLOBAL & BACKGROUND STYLING
+   ========================================== */
+body {
+  /* Sets the background image with a dark translucent overlay for text readability */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("images/nebula-bg.jpg");
+  background-size: cover; /* Scales the image to cover the entire screen */
+  background-position: center; /* Centers the image focal point */
+  background-repeat: no-repeat; /* Prevents image tiling */
+  background-attachment: fixed; /* Keeps background fixed when scrolling */
+  min-height: 100vh; /* Ensures body takes up full screen height */
+  margin: 0; /* Removes default browser margins */
+  font-family: Arial, sans-serif; /* Sets a clean default font */
+  color: #ffffff; /* Sets global text color to white */
+  display: flex;
+  flex-direction: column; /* Allows footer to stick to the bottom nicely */
+}
+
+/* Forces the main content to expand so the footer stays pushed down */
+main {
+  flex: 1;
+}
+
+/* ==========================================
+   2. NAVBAR & BUTTON STYLING
+   ========================================== */
+.navbar {
+  background-color: rgba(
+    26,
+    26,
+    46,
+    0.9
+  ); /* Semi-transparent dark background */
+  padding: 15px 20px;
+  position: relative;
+}
+
+/* Hides the checkbox used for the mobile toggle */
+.menu-checkbox {
+  display: none;
+}
+
+/* Hides the hamburger icon by default on desktop computers */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Desktop layout: arranges links horizontally */
+.nav-links {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+/* Reusable style for all navigation buttons */
+.nav-btn {
+  text-decoration: none; /* Removes underline from links */
+  color: #ffffff; /* White text color */
+  background-color: #16213e; /* Dark blue button background */
+  padding: 10px 20px; /* Internal spacing */
+  border-radius: 5px; /* Slightly rounds the corners */
+  font-size: 16px;
+  transition: background-color 0.3s ease; /* Smooth hover transition */
+}
+
+/* Hover effect when mouse moves over any button */
+.nav-btn:hover {
+  background-color: #0f3460;
+}
+
+/* Active state highlight for the current page */
+.nav-btn.active {
+  background-color: #e94560; /* Vibrant accent color */
+  font-weight: bold; /* Makes current page text stand out */
+}
+
+/* ==========================================
+   3. CONTENT BOX STYLING
+   ========================================== */
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.content-box {
+  max-width: 750px;
+  background: rgba(0, 0, 0, 0.7); /* Translucent dark box for readability */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.content-box h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.content-box p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+/* ==========================================
+   4. FOOTER STYLING
+   ========================================== */
+.site-footer {
+  background-color: rgba(26, 26, 46, 0.95);
+  color: #b0b0b0;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ==========================================
+   5. MOBILE RESPONSIVENESS (Media Query)
+   ========================================== */
+@media (max-width: 768px) {
+  /* Show the hamburger icon on screens 768px wide or smaller */
+  .hamburger {
+    display: block;
+  }
+
+  /* Hide the navigation links by default on mobile */
+  .nav-links {
+    display: none;
+    flex-direction: column; /* Stack buttons vertically */
+    margin-top: 15px;
+  }
+
+  /* When the hidden checkbox is checked, display the links */
+  .menu-checkbox:checked ~ .nav-links {
+    display: flex;
+  }
+
+  /* Center the button text on mobile screens */
+  .nav-btn {
+    text-align: center;
+  }
+}
+/* ==========================================
+   CONTACT FORM STYLING
+   ========================================== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 25px;
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #e0e0e0;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(22, 33, 62, 0.8);
+  color: #ffffff;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #e94560; /* Highlights border with your accent color when typing */
+}
+
+.submit-btn {
+  background-color: #e94560;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-start;
+}
+
+.submit-btn:hover {
+  background-color: #ff6b81;
+}
+/* ==========================================
+   INFO PAGE CUSTOM SECTION STYLING
+   ========================================== */
+
+/* Styles the container holding the info content */
+.info-section {
+  text-align: left; /* Aligns text to the left for readability */
+  margin-top: 25px;
+}
+
+/* Styles every h3 heading inside the info section */
+.info-section h3 {
+  color: #e94560; /* Uses your vibrant accent color */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Adds a subtle underline divider */
+  padding-bottom: 8px; /* Adds space between text and the underline */
+  margin-top: 30px; /* Adds breathing room above each heading */
+}
+
+/* Styles unordered lists (bullet points) inside the info section */
+.info-section ul {
+  list-style-type: square; /* Changes standard round bullets to sleek squares */
+  padding-left: 25px; /* Indents the list nicely */
+  margin-top: 10px;
+}
+
+/* Styles each individual list item (li) */
+.info-section li {
+  margin-bottom: 12px; /* Adds vertical spacing between list items */
+  color: #e0e0e0; /* Soft white/gray color for easy reading */
+  line-height: 1.6; /* Increases line spacing */
+}
+
+/* Styles regular paragraphs inside the info section */
+.info-section p {
+  line-height: 1.7;
+  color: #dcdcdc;
+}

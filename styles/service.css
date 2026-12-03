@@ -1,0 +1,102 @@
+/* ==========================================
+   DEDICATED SERVICE PAGE STYLE-SHEET (service.css)
+   ========================================== */
+
+/* The outer box holding the slideshow elements */
+.slideshow-container {
+  max-width: 650px;
+  position: relative;
+  margin: 20px auto 0 auto;
+}
+
+/* Hides all slides by default so JavaScript can reveal them one at a time */
+.slide {
+  display: none;
+}
+
+/* Ensures images inside the slide fit nicely without distorting */
+.slide img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Styling for the Left (<) and Right (>) Arrow Buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 45%;
+  width: auto;
+  padding: 14px 18px;
+  margin-top: -22px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 22px;
+  transition: background-color 0.3s ease;
+  user-select: none; /* Prevents text highlighting when clicking rapidly */
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.6
+  ); /* Semi-transparent dark background for visibility */
+  border-radius: 4px;
+}
+
+/* Positions the 'Next' arrow on the right edge */
+.next {
+  right: 10px;
+}
+
+/* Positions the 'Previous' arrow on the left edge */
+.prev {
+  left: 10px;
+}
+
+/* Darkens the arrow background slightly when hovered with the mouse */
+.prev:hover,
+.next:hover {
+  background-color: rgba(
+    233,
+    69,
+    96,
+    0.8
+  ); /* Matches your active button accent color */
+}
+
+/* Caption text displayed underneath each active slide image */
+.slide-caption {
+  color: #f2f2f2;
+  font-size: 16px;
+  padding: 12px 10px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ==========================================
+   FADE-IN ANIMATION EFFECT
+   ========================================== */
+
+/* Applies the animation to any element with the 'fade' class */
+.fade {
+  animation-name: fadeEffect;
+  animation-duration: 0.8s; /* Smooth 0.8 second transition */
+}
+
+/* Defines how the fade animation behaves from start to finish */
+@keyframes fadeEffect {
+  from {
+    opacity: 0.4;
+  } /* Starts slightly transparent */
+  to {
+    opacity: 1;
+  } /* Ends fully visible */
+}
+/* Active state highlight for the current page */
+.nav-btn.active {
+  background-color: #e94560; /* Vibrant accent color */
+  font-weight: bold; /* Makes current page text stand out */
+}

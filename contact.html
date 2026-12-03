@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Astronomy Website</title>
+    <!-- Links your shared global stylesheet -->
+    <link rel="stylesheet" href="styles/tags.css" />
+    <link rel="icon" href="img/nature.jpg" />
+  </head>
+  <body>
+    <!-- Navigation Bar Container -->
+    <nav class="navbar">
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+      <div class="nav-links">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="about.html" class="nav-btn">About</a>
+        <a href="services.html" class="nav-btn">Service</a>
+        <a href="info.html" class="nav-btn">Info</a>
+        <a href="contact.html" class="nav-btn active">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Main Content Body with Contact Form -->
+    <main class="hero-section">
+      <div class="content-box">
+        <h1>Get in Touch</h1>
+        <p>
+          Have questions about our telescope feeds, upcoming celestial events,
+          or services? Send us a message below!
+        </p>
+
+        <!-- Contact Form -->
+        <!-- Note: To make the form actually send emails, see the tip below using Form-spree -->
+        <form
+          action="https://formspree.io/f/your-form-id"
+          method="POST"
+          class="contact-form"
+        >
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="Enter your name"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="Enter your email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Type your message here..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Astronomy Website. Exploring the cosmos together.</p>
+    </footer>
+  </body>
+</html>
